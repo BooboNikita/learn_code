@@ -16,6 +16,7 @@
 
 ## 文档
 
+- [iOS Harness 岗位复习](iOS-Harness移动端AI岗位复习/README.md)：面向移动端 AI 金融科技岗位的 iOS 复习专题，覆盖 Swift、iOS 系统机制、端侧 AI、性能稳定性、架构工程化、跨端融合和项目面试表达。
 - [Android 基础](Android基础.md)：系统架构、四大组件与生命周期、Handler 与 Binder、View 绘制与事件分发、进程线程与内存、存储网络、Jetpack/Compose、性能优化。
 - [Android 面试题](Android面试题.md)：组件/消息机制/IPC/View/线程 ANR/内存性能/架构 Compose 高频题与开放题。
 - [Kotlin 语言基础](Kotlin语言基础.md)：Kotlin 是什么、与 JVM/Java 的关系、Android 中的使用、核心语法速览。
